@@ -21,6 +21,8 @@ Thumbs.db
 
 # Env (no secrets in repo)
 .env
+.env.*
+!.env.example
 .env.local
 *.local
 
